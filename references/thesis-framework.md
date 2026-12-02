@@ -2,7 +2,9 @@
 
 This reference guides thesis construction across medical and health-science study designs.
 
-## Standard Thesis Structure
+## Illustrative Thesis Structure
+
+Use this as a planning scaffold, not a universal required outline. Confirm chapter count, front matter, heading names, order, and required end matter against the applicable current guide and approved protocol; proposals and completed theses may differ.
 
 1. Cover page.
 2. Secondary cover page.
@@ -153,7 +155,33 @@ Keep only content that supports objectives, variables, and discussion.
 2.3. Đạo đức trong nghiên cứu
 ```
 
-Chapter 2 must define population, unit of observation, criteria, sample size, sampling, variables, measurements, groups, timepoints, outcomes, statistical tests/models, missing-data handling, and ethics.
+Chapter 2 must define population, unit of observation, criteria, sample size, sampling, variables, measurements, groups, timepoints, outcomes, statistical tests/models, missing-data handling, and ethics. Adapt the section order and names to the applicable institutional guide, study design, objectives, and approved protocol; this outline is a planning aid, not a universal mandatory sequence.
+
+### Chapter 2 organization, length, and writing
+
+- Organize methods so a reader can understand and, where applicable, reproduce who was studied, how participants/samples were selected, what was measured or done, when and how it was measured, and how data were analyzed.
+- A flexible order is: study population/eligibility/site/time; design; sample size; sampling/recruitment; study content and operational variable definitions; data collection, measurement, procedure or follow-up as relevant; statistical analysis; ethics. Combine, rename, reorder, or omit subsections when the guide/design supports it; do not include empty headings to imitate a sample.
+- Make length follow actual methodological detail and the applicable guide. The three audited completed theses had Chapter 2 spans of 14–17 pages inclusive; this observation is not a quota. A separate local completed-thesis guide recommends approximately 15–20% of the thesis; apply only when that guide governs the document. Never transfer proposal page limits to a completed thesis.
+- Explain operational actions briefly and precisely enough for reproducibility. Do not use Chapter 2 for a literature review, background overview, extended rationale, result interpretation, mechanism explanation, or discussion already assigned to Chapters 1 or 4. Keep a brief methodological rationale only when it clarifies a consequential choice.
+- Use flowcharts, research diagrams, measurement schedules, or tables only when they clarify sampling, intervention/follow-up, variable capture, or analysis; explain the relevant process in text and keep the visual consistent with it.
+
+### Canonical variable dictionary and operational definitions
+
+Create one canonical variable dictionary before Chapter 3. For each variable, specify as applicable:
+
+- Canonical name and aliases; role in an objective/analysis (outcome, exposure, covariate, grouping variable); construct and operational definition.
+- Data type and measurement scale; valid values/allowed codes; missing-value codes kept distinct from true values; source/instrument or record/lab method.
+- Units and precision; categories/cutoffs, boundary inclusivity, reference category, and any derivation from a continuous source variable.
+- Measurement time, index date/time zero, observation window, repeated-measure rule, and denominator/analysis population.
+- Planned summary, comparison/test/model, and model increment/unit or coding/reference group when applicable.
+
+Add design-specific details as relevant: case/control selection and matching; cohort time zero, follow-up, event, censoring and loss to follow-up; intervention/regimen, dose, adherence, co-interventions and assessment schedule; diagnostic index test/reference standard, cutoff and 2×2 denominator; survival event and time origin. For scales, define item direction, range, domains, reverse coding, score and missing-item rule. For derived/composite variables, document formula, component units, rounding, Boolean/temporal logic and outcome window.
+
+Keep continuous measurements at their original scale where appropriate; document any derived categories and cutoffs separately, including the unit or increment used for model estimates. Define every category so another person can reproduce classification, including each ordinal level and its direction, count-event unit and observation window, and the formula/rounding for derived indices. Never code missing as “no” or silently change a cutoff/grouping after seeing results. Record the reason, source, and decision timing for any justified recode or changed grouping.
+
+### Cross-chapter and analysis consistency check
+
+Use the same construct, label, coding, units, categories, cutoffs, timepoint/window, denominator, and reference group in Chapter 2, data-collection form, data dictionary/script, Chapter 3 tables/models, and conclusion. Check every Chapter 3 variable against a Chapter 2 operational definition. For each table/model, verify analysis N, percentage base, missing-data handling, test/model, effect measure, confidence interval, unit of increase, and reference group against the plan and output. Flag discrepancies; do not infer or silently repair them from a table or thesis example. QC category boundaries, valid/missing codes, out-of-range values, and denominators by objective and timepoint.
 
 ## Study Design Details
 

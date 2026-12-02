@@ -27,10 +27,10 @@ Preferred outputs: docx/xlsx/png/md
 
 1. Read proposal/thesis first.
 2. Extract title, objectives, chapter 2, variables, groups, timepoints, outcomes, and statistical plan.
-3. Read dataset and create data dictionary.
-4. Match proposal variables to dataset variables.
-5. Create `qc_missing.xlsx` or equivalent variable-match report.
-6. Create `analysis_plan_chapter3.md` before tables.
+3. Treat chapter 2 operational definitions as the canonical analysis specification; create one data dictionary with names/aliases, role, type/scale, allowed and missing codes, units, cutoffs/categories, source, time/window, denominator, derivation, and planned use.
+4. Read dataset and map its columns to canonical variables without changing source values.
+5. Create `qc_missing.xlsx` or equivalent variable-match report, including unresolved definition, unit, coding, timepoint, or denominator mismatches.
+6. Create `analysis_plan_chapter3.md` before tables; crosswalk every planned output to objective, canonical variables, analysis N/denominator, timepoint, and Chapter 2 test/model.
 7. Write reproducible R scripts.
 8. Generate chapter 3 tables/figures.
 9. Generate Vietnamese result comments for each table/figure.

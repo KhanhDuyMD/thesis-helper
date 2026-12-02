@@ -1,23 +1,25 @@
 ---
 name: thesis-helper
-description: Build, review, and operationalize Vietnamese medical/health-science thesis structures. Use when the user asks to write or revise a thesis proposal or thesis, create thesis titles/objectives, build opening/chapter 1/chapter 2/chapter 3/chapter 4/conclusion/reference structure, adapt the framework to different study designs, or create prompts for an R/data-analysis agent to analyze and present chapter 3 from a proposal and dataset. Handles descriptive, cross-sectional analytic, case-control, cohort, before-after, intervention, diagnostic accuracy, prognostic/prediction, survival, genetic/SNP, scale validation, qualitative, and mixed-methods theses.
+description: Build, review, and operationalize Vietnamese medical/health-science thesis structures. Use when the user asks to write or revise a thesis proposal or completed thesis, apply institution-specific formatting and heading rules, create titles/objectives, build chapter 1/chapter 2/chapter 3/chapter 4/conclusion/reference structures, standardize variable definitions across methods and results, adapt frameworks to study designs, or create prompts for an R/data-analysis agent to analyze chapter 3 from a proposal and dataset. Handles descriptive, cross-sectional analytic, case-control, cohort, before-after, intervention, diagnostic accuracy, prognostic/prediction, survival, genetic/SNP, scale validation, qualitative, and mixed-methods theses.
 ---
 
 # Thesis-Helper
 
 ## Core Workflow
 
-1. Identify study design before writing anything.
+1. Identify institution, degree/program, document type (proposal or completed thesis), study design, and applicable current formatting guide before drafting.
 2. Identify main analysis direction: descriptive, associated factors, treatment, diagnosis, prognosis, prediction model, survival, genetics, scale validation, qualitative, or mixed-methods.
 3. Align title, objectives, chapter 2, chapter 3, chapter 4, conclusion, and recommendations.
-4. Build chapter 2 before chapter 3; chapter 2 defines variables, groups, timepoints, denominators, tests, and models.
-5. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep chapter 3 results-only, without causal explanation or literature comparison.
-6. Keep chapter 4 parallel to chapter 3; compare with literature and explain findings there.
-7. Keep conclusions matched to objectives only.
+4. Build chapter 2 before chapter 3. Maintain one canonical variable dictionary and align its definitions with the objectives, collection form, dataset/code, analyses, chapter 3 tables, and conclusion.
+5. Treat chapter outlines, section names, numbering, and page counts as guide-specific. Separate official requirements from local examples; do not turn sample variation into universal rules.
+6. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep chapter 3 results-only, without causal explanation or literature comparison.
+7. Keep chapter 4 parallel to chapter 3; compare with literature and explain findings there.
+8. Keep conclusions matched to objectives only.
 
 ## Use References
 
-- For thesis structure across designs, read `references/thesis-framework.md`.
+- For thesis structure and chapter 2 methods/variable rules across designs, read `references/thesis-framework.md`.
+- For institution-specific proposal and completed-thesis presentation rules, read `references/formatting-guidance.md`; apply only the guide matching the requested document and institution.
 - For prompts that direct an R/code agent to analyze chapter 3 from a proposal and dataset, read `references/r-chapter3-agent.md`.
 
 ## Design Guardrails
