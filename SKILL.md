@@ -10,7 +10,7 @@ description: Build, review, and operationalize Vietnamese medical/health-science
 1. Identify institution, degree/program, document type (proposal or completed thesis), study design, and applicable current formatting guide before drafting.
 2. Identify main analysis direction: descriptive, associated factors, treatment, diagnosis, prognosis, prediction model, survival, genetics, scale validation, qualitative, or mixed-methods.
 3. Align title, objectives, chapter 2, chapter 3, chapter 4, conclusion, and recommendations.
-4. Build chapter 2 before chapter 3. Maintain one canonical variable dictionary and align its definitions with the objectives, collection form, dataset/code, analyses, chapter 3 tables, and conclusion.
+4. Build chapter 2 before chapter 3. Present Chapter 2 variable definitions only as prose or nested lists, never as a variable table; keep any canonical variable register as an internal quality-control aid. Align definitions with the objectives, collection form, dataset/code, analyses, chapter 3 tables, and conclusion.
 5. Treat chapter outlines, section names, numbering, and page counts as guide-specific. Separate official requirements from local examples; do not turn sample variation into universal rules.
 6. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep chapter 3 results-only, without causal explanation or literature comparison.
 7. Keep chapter 4 parallel to chapter 3; compare with literature and explain findings there.
