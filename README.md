@@ -1,6 +1,6 @@
 # Thesis Helper
 
-Skill hỗ trợ xây dựng, rà soát và chuẩn hóa đề cương/luận văn y học và khoa học sức khỏe bằng tiếng Việt. Dùng với Codex hoặc Kilo để lập cấu trúc luận văn, soạn khung phương pháp, chuẩn hóa định nghĩa biến và lập kế hoạch trình bày kết quả Chương 3.
+Skill hỗ trợ xây dựng, rà soát và chuẩn hóa đề cương/luận văn y học và khoa học sức khỏe bằng tiếng Việt.
 
 ## Tính năng
 
