@@ -40,7 +40,7 @@ Khởi động lại ứng dụng hoặc làm mới danh sách skills nếu skil
 Gọi `thesis-helper` khi cần lập hoặc rà soát đề cương/luận văn. Nêu rõ:
 
 1. Trường/cơ sở đào tạo, chương trình và bậc học.
-2. Tài liệu đang làm: đề cương hay luận văn hoàn chỉnh.
+2. Tài liệu đang làm: đề cương CKII, đề cương nghiên cứu sinh (NCS), hay luận văn hoàn chỉnh.
 3. Thiết kế nghiên cứu, mục tiêu, đối tượng, thời gian và địa điểm.
 4. Quy định hình thức hiện hành hoặc mẫu được phép dùng.
 5. Dữ liệu/phiếu thu thập và đầu ra mong muốn, nếu cần lập kế hoạch phân tích.
