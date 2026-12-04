@@ -17,16 +17,20 @@ Verify every limit against the actual guide before applying; do not transfer pro
 
 ## Local completed-thesis guide
 
-For the audited completed-thesis guide, the expected structure includes introduction, overview/literature review, methods, results, discussion, conclusions and recommendations, publications, references, and appendices. It describes Chapter 2 as approximately 15–20% of the completed thesis and expects design, subjects, site/time, sample, independent/dependent variables, measurement/data collection, process, analysis, and ethics. Treat both the chapter composition and approximate proportion as local-guide requirements only; page share is an orientation, not a universal quota.
+The local versioned reference available in the thesis folders is titled “Hướng dẫn viết và trình bày luận văn” and carries identifier `BM.2021/ĐTSĐH/CKII.HDV&TBLV/10.0`. Apply it only when it governs the institution/program and document being prepared. It describes the structure as introduction, overview/literature review, methods, results, discussion, conclusions and recommendations, publications, references, and appendices. It describes Chapter 2 as approximately 15–20% of the completed thesis and expects design, subjects, site/time, sample, independent/dependent variables, measurement/data collection, process, analysis, and ethics. It does not prescribe prose versus table format for variable definitions. Treat composition and approximate share as local-guide requirements, not a universal quota.
 
-The audited guide's presentation conventions are also local: Arabic heading numbering with at most four levels and at least two children per heading group; chapter headings uppercase, bold, centered; subsection headings bold and justified, without first-line indent or final period/colon; table of contents omits level-two headings and abbreviations; preliminary pages use Roman numerals, main text starts Arabic numbering at 1, and references/appendices are unnumbered. Place table captions above and figure captions below; include source notes and in-text callouts as required by that guide.
+The versioned guide's presentation conventions are also local: Arabic heading numbering with at most four levels and at least two children per heading group; chapter headings uppercase, bold, centered; subsection headings bold and justified, without first-line indent or final period/colon; table of contents omits level-two headings and abbreviations; preliminary pages use Roman numerals, main text starts Arabic numbering at 1, and references/appendices are unnumbered. Place table captions above and figure captions below; include source notes and in-text callouts as required by that guide.
+
+The corpus also contains an undated local guidance copy with a different total-page cap from the versioned reference. Do not combine those page limits. Verify the current issuing document, institution, program, and scope before applying a cap or claiming a requirement.
 
 Check the current institution-issued guide before applying these exact rules to a new thesis. Do not copy personal or project-specific material from sample theses into this skill.
 
 ## How to use sample theses
 
 - Use examples to identify feasible ways to organize content, not to establish mandatory formatting or chapter structure.
+- For Chapter 2, the local corpus contains both objective/domain-based prose or lists and a standalone variable-definition section with tables. Choose the presentation form from the applicable guide and what makes operational definitions reproducible; do not make either format a universal rule.
 - Audited completed theses varied between four and five chapters and differed in chapter-label punctuation. Keep chapter count, exact heading names, punctuation, order, and page length open unless the applicable guide or approved protocol specifies them.
+- Local samples contain duplicated, skipped, and out-of-order subsection numbers. Recheck heading numbering and hierarchy against the applicable guide; do not copy numbering defects from a sample.
 - Three audited completed theses had Chapter 2 spans of 14–17 pages inclusive. This is a corpus observation, not a quota or recommended universal range.
 - Preserve an institution's prescribed heading names, numbering, typography, page setup, caption placement, and contents rules when supplied. Otherwise, propose a clear consistent scheme and label it as a working choice for confirmation.
 
