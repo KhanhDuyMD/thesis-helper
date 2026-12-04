@@ -4,7 +4,7 @@ Use this reference only after identifying the institution, degree/program, docum
 
 ## SDH postgraduate proposal guide (2024)
 
-The attached PDF is the 2024 postgraduate proposal guide from Can Tho University of Medicine and Pharmacy. Apply it only to proposals governed by that guide, not to completed theses or doctoral dissertations. Its page limits are proposal-specific:
+The attached PDF is the 2024 postgraduate proposal guide from Can Tho University of Medicine and Pharmacy. Apply it only to proposals governed by that guide, not to completed theses. Its listed page limits cover master's/BSNT and CKII proposals; do not assume they cover NCS research proposals unless an NCS-specific rule says so. Its page limits are proposal-specific:
 
 - Mở đầu: 1–2 pages, covering the rationale and objectives.
 - Total proposal length: master's/BSNT 24–35 pages; CKII 28–40 pages, excluding timeline, references, and appendices.
@@ -54,5 +54,5 @@ Check the current institution-issued guide before applying these exact rules to 
 
 ## Document-format check
 
-Before drafting, record: guide title/version/date and scope; proposal versus completed thesis; degree/program; required front matter and chapters; heading depth/names/numbering; page and chapter limits; font/spacing/margins/pagination; contents rules; caption/table/figure/equation style; reference and appendix rules. Mark each as `required by guide`, `local example`, or `working recommendation`.
+Before drafting, record: guide title/version/date and scope; document type; if it is a proposal, whether it is a CKII thesis proposal or an NCS research proposal; degree/program; required front matter and chapters; heading depth/names/numbering; page and chapter limits; font/spacing/margins/pagination; contents rules; caption/table/figure/equation style; reference and appendix rules. Mark each as `required by guide`, `user-specified`, `local example`, or `working recommendation`.
 
