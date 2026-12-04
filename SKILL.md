@@ -1,13 +1,13 @@
 ---
 name: thesis-helper
-description: Build, review, and operationalize Vietnamese medical/health-science theses. Use when the user asks to draft or revise a proposal or completed thesis, apply institution-specific formatting, structure the introduction and chapters, define variables, plan sample sizes with design-specific formulas, humanize academic prose without changing scientific meaning, or create an R analysis prompt. Covers descriptive, cross-sectional, case-control, cohort, intervention, diagnostic, prognostic, survival, genetic, scale-validation, qualitative, and mixed-methods studies.
+description: Build, review, and operationalize Vietnamese medical/health-science theses. Use when the user asks to draft or revise a CKII thesis proposal, an NCS research proposal, or a completed thesis; apply institution-specific formatting; structure the introduction and chapters; define variables; plan sample sizes with design-specific formulas; humanize academic prose without changing scientific meaning; or create an R analysis prompt. Covers descriptive, cross-sectional, case-control, cohort, intervention, diagnostic, prognostic, survival, genetic, scale-validation, qualitative, and mixed-methods studies.
 ---
 
 # Thesis-Helper
 
 ## Core Workflow
 
-1. Identify institution, degree/program, document type (proposal or completed thesis), study design, and applicable current formatting guide before drafting.
+1. Identify the institution, degree/program, document type, and study design before drafting. For a proposal, classify it as a CKII thesis proposal or an NCS research proposal; do not infer this from the folder or filename. Select a guide whose scope covers that exact type.
 2. Identify main analysis direction: descriptive, associated factors, treatment, diagnosis, prognosis, prediction model, survival, genetics, scale validation, qualitative, or mixed-methods.
 3. Align title, objectives, chapter 2, chapter 3, chapter 4, conclusion, and recommendations.
 4. For the user-requested format, keep Mở đầu to at most two pages and follow the content order in `references/thesis-framework.md`. Keep those user instructions separate from rules in attached guides.
