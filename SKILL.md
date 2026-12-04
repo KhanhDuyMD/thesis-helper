@@ -1,6 +1,6 @@
 ---
 name: thesis-helper
-description: Build, review, and operationalize Vietnamese medical/health-science thesis structures. Use when the user asks to write or revise a thesis proposal or completed thesis, apply institution-specific formatting and heading rules, create titles/objectives, build chapter 1/chapter 2/chapter 3/chapter 4/conclusion/reference structures, standardize variable definitions across methods and results, adapt frameworks to study designs, or create prompts for an R/data-analysis agent to analyze chapter 3 from a proposal and dataset. Handles descriptive, cross-sectional analytic, case-control, cohort, before-after, intervention, diagnostic accuracy, prognostic/prediction, survival, genetic/SNP, scale validation, qualitative, and mixed-methods theses.
+description: Build, review, and operationalize Vietnamese medical/health-science theses. Use when the user asks to draft or revise a proposal or completed thesis, apply institution-specific formatting, structure the introduction and chapters, define variables, plan sample sizes with design-specific formulas, humanize academic prose without changing scientific meaning, or create an R analysis prompt. Covers descriptive, cross-sectional, case-control, cohort, intervention, diagnostic, prognostic, survival, genetic, scale-validation, qualitative, and mixed-methods studies.
 ---
 
 # Thesis-Helper
@@ -10,17 +10,19 @@ description: Build, review, and operationalize Vietnamese medical/health-science
 1. Identify institution, degree/program, document type (proposal or completed thesis), study design, and applicable current formatting guide before drafting.
 2. Identify main analysis direction: descriptive, associated factors, treatment, diagnosis, prognosis, prediction model, survival, genetics, scale validation, qualitative, or mixed-methods.
 3. Align title, objectives, chapter 2, chapter 3, chapter 4, conclusion, and recommendations.
-4. Build Chapter 2 before Chapter 3. In “Nội dung nghiên cứu” (2.2.4), start with “Đặc điểm chung,” then cover Mục tiêu 1, Mục tiêu 2, and Mục tiêu 3 when present. Give each approved objective its own subsection in proposal order, and keep its variables there. Use prose, lists, or a table as the applicable guide allows. Keep the canonical variable register internal unless the guide requires it in the thesis. Check each definition against the objective, collection form, dataset/code, analysis, Chapter 3, and conclusion.
-5. Keep the 2.2.4 order above. Follow the applicable guide for other chapter outlines, headings, numbering, and page limits. Use theses to see possible layouts; follow the guide for requirements.
-6. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep chapter 3 results-only, without causal explanation or literature comparison.
-7. Keep chapter 4 parallel to chapter 3; compare with literature and explain findings there.
-8. Keep conclusions matched to objectives only.
-9. After the scientific content is settled, use the humanizer skill on narrative prose that sounds formulaic. Preserve headings and their order, medical terms, variable names and definitions, methods, values, units, cutoffs, citations, and findings. Check each rewrite against the source.
+4. For the user-requested format, keep Mở đầu to at most two pages and follow the content order in `references/thesis-framework.md`. Keep those user instructions separate from rules in attached guides.
+5. Build Chapter 2 before Chapter 3. In “Nội dung nghiên cứu” (2.2.4), start with “Đặc điểm chung,” then cover Mục tiêu 1, Mục tiêu 2, and Mục tiêu 3 when present. Give each approved objective its own subsection in proposal order, and keep its variables there. Use prose, lists, or a table as the applicable guide allows. Keep the canonical variable register internal unless the guide requires it in the thesis. Check each definition against the objective, collection form, dataset/code, analysis, Chapter 3, and conclusion.
+6. Keep the 2.2.4 order above. Follow the applicable guide for other chapter outlines, headings, numbering, and page limits. Use theses to see possible layouts; follow the guide for requirements.
+7. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep Chapter 3 results-only, without causal explanation or literature comparison.
+8. Keep Chapter 4 parallel to Chapter 3; compare with literature and explain findings there.
+9. Keep conclusions matched to objectives only.
+10. After the scientific content is settled, use the humanizer skill on narrative prose that sounds formulaic. Preserve headings and their order, medical terms, variable names and definitions, methods, values, units, cutoffs, citations, and findings. Check each rewrite against the source.
 
 ## Use References
 
 - For thesis structure and chapter 2 methods/variable rules across designs, read `references/thesis-framework.md`.
 - For institution-specific proposal and completed-thesis presentation rules, read `references/formatting-guidance.md`; apply only the guide matching the requested document and institution.
+- For sample-size formulas and design corrections, read `references/sample-size-methods.md` and choose a formula that matches the primary objective and planned analysis.
 - For prompts that direct an R/code agent to analyze chapter 3 from a proposal and dataset, read `references/r-chapter3-agent.md`.
 
 ## Design Guardrails
@@ -51,9 +53,9 @@ When helping write or plan a thesis, produce:
 1. Normalized title.
 2. Study design classification.
 3. Specific measurable objectives.
-4. Opening/Đặt vấn đề outline.
-5. Chapter 1 outline aligned to objectives.
-6. Chapter 2 methods framework aligned to design.
+4. Mở đầu outline with cited numerical context, title and objectives, within two pages.
+5. Chapter 1 outline: disease overview, Objective 1, Objective 2, Objective 3 if present, research worldwide, then research in Vietnam.
+6. Chapter 2 framework aligned to design, including the sample-size formula, assumptions, input sources, and adjustments.
 7. Chapter 3 table/figure plan aligned to the objectives and design, with title, analytic N/denominator, groups/timepoints, cell layout, units/summary format, consistent number format, test/model notes, and model effect/CI/reference/scale/adjustment when applicable; use the 3.1 general-characteristics opening when appropriate.
 8. Chapter 4 discussion outline parallel to chapter 3.
 9. Conclusion and recommendation templates.
