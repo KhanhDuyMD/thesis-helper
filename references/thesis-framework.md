@@ -114,26 +114,27 @@ Qualitative:
 
 ## Introduction Structure
 
-Use four paragraphs:
+The following are user-requested content rules, separate from the attached SDH 2024 proposal guide.
 
-1. Disease/problem burden, frequency, severity, health relevance.
-2. Main variable, intervention, tool, biomarker, gene, or model and why it matters.
-3. Evidence gap, contradiction, lack of Vietnamese/local data.
-4. Rationale, thesis title, objectives.
+- Keep Mở đầu to no more than two pages.
+- State the problem and why it matters. Include relevant numerical evidence and cite the source beside each statistic. Do not invent a number or citation.
+- Explain the evidence gap or local need, then restate the approved thesis title and objectives exactly.
+- Do not use abbreviations in Mở đầu except in proper names.
 
 ## Chapter 1 Structure
 
-Generic:
+Follow the user-requested major-section order:
 
 ```text
-1.1. Tổng quan về bệnh/vấn đề nền
-1.2. Tổng quan về biến chính/công cụ/can thiệp/biomarker/gen
-1.3. Các yếu tố liên quan, cơ chế hoặc mô hình lý thuyết
-1.4. Tình hình nghiên cứu trên thế giới
-1.5. Tình hình nghiên cứu tại Việt Nam
+1.1. Tổng quan hoặc đại cương về bệnh lý nghiên cứu
+1.2. Nội dung phục vụ mục tiêu 1
+1.3. Nội dung phục vụ mục tiêu 2
+1.4. Nội dung phục vụ mục tiêu 3, nếu có
+1.5. Tình hình nghiên cứu trên thế giới
+1.6. Tình hình nghiên cứu tại Việt Nam
 ```
 
-Keep only content that supports objectives, variables, and discussion.
+Use objective-specific headings that reflect the approved objectives. Review the concepts, measures, and evidence each objective needs. Present studies outside Vietnam before studies in Vietnam. Avoid repeating the disease overview in later sections.
 
 ## Flexible Chapter 2 Outline
 
@@ -163,6 +164,7 @@ Chapter 2 must define population, unit of observation, criteria, sample size, sa
 
 - Organize methods so a reader can understand and, where applicable, reproduce who was studied, how participants/samples were selected, what was measured or done, when and how it was measured, and how data were analyzed.
 - A flexible order is: study population/eligibility/site/time; design; sample size; sampling/recruitment; study content and operational variable definitions; data collection, measurement, procedure or follow-up as relevant; statistical analysis; ethics. Combine, rename, reorder, or omit subsections when the guide/design supports it; do not include empty headings to imitate a sample.
+- Choose the sample-size formula from `references/sample-size-methods.md` by the primary objective and planned analysis. State the assumptions, source of each input, alpha, power or precision, allocation, and any design or loss-to-follow-up adjustment.
 - Make length follow actual methodological detail and the applicable guide. The three audited completed theses had Chapter 2 spans of 14–17 pages inclusive; this observation is not a quota. A separate local completed-thesis guide recommends approximately 15–20% of the thesis; apply only when that guide governs the document. Never transfer proposal page limits to a completed thesis.
 - Explain operational actions briefly and precisely enough for reproducibility. Do not use Chapter 2 for a literature review, background overview, extended rationale, result interpretation, mechanism explanation, or discussion already assigned to Chapters 1 or 4. Keep a brief methodological rationale only when it clarifies a consequential choice.
 - Use flowcharts, research diagrams, measurement schedules, or tables only when they clarify sampling, intervention/follow-up, variable capture, or analysis; explain the relevant process in text and keep the visual consistent with it.
