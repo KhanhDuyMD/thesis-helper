@@ -170,7 +170,17 @@ Chapter 2 must define population, unit of observation, criteria, sample size, sa
 
 ### Presenting variables in “Nội dung nghiên cứu”
 
-- Under 2.2.4, follow this order: **general characteristics → Objective 1 → Objective 2 → Objective 3, if present**. Use a “Đặc điểm chung” subsection first, then one subsection per approved objective in its original order. Do not omit an approved objective or invent an extra one. Within each objective, group variables by meaningful domain (for example, clinical, laboratory, treatment, or outcome variables) when that improves readability.
+- Use this order in 2.2.4: “Đặc điểm chung,” “Mục tiêu 1,” “Mục tiêu 2,” and “Mục tiêu 3” when present. Give each approved objective its own subsection in proposal order. Group variables within an objective by clinical, laboratory, imaging, treatment, or outcome domain when that helps readers follow the content.
+
+### Nested layouts observed in completed theses
+
+The theses used several ways to organize content inside each objective:
+
+- **By domain:** clinical, laboratory, paraclinical, imaging, genotype, treatment, or outcome measures.
+- **By stage or timepoint:** baseline, intervention, and post-intervention or follow-up measures for studies with repeated assessments.
+- **By comparison group:** cases and controls, genotype groups, or intervention and comparator groups when those comparisons serve the objective.
+
+These layouts sit inside the required order that starts with general characteristics and then follows the objectives. Choose the nested layout that matches the study design and collection plan.
 - Present variable definitions as concise prose, hierarchical lists, or a clearly structured table according to the applicable guide, study design, and amount/type of variables. Organize them by objective or meaningful domain. A table is useful when several variables share comparable definition fields, but it is not mandatory; do not let it replace prose about the population, measurement process, or procedures.
 - When a variable table is used, include at least the variable name, operational definition, type/scale, and applicable values/categories or codes. Add source/instrument, collection or measurement method, timepoint/window, unit, cutoff/boundary, and derived rule where needed to reproduce the classification. The local table example used columns for variable name, definition, type, and value; its other measurement details were not a consistent column schema.
 - Introduce the shared measurement frame once for a coherent group—such as source, setting, instrument, or assessment visit—then state variable-specific exceptions beside the variable. Avoid one long paragraph that mixes unrelated constructs, and avoid bare lists that name variables without defining how they are obtained or classified.
@@ -186,7 +196,13 @@ For a variable-definition paragraph, use this compact sequence as applicable: **
 
 Maintain a canonical variable-definition register as an internal planning and quality-control aid before Chapter 3. It does not prescribe how the thesis presents definitions: render relevant fields as prose, nested lists, or a table according to the applicable guide. Do not add the register as a thesis section or appendix unless the guide or approved protocol requires it. Cross-check labels, coding, units, categories, timing, denominators, and analyses against this register.
 
-Corpus observation, not a rule: the review covered 45 unique project theses—16 from 2024–2025 and 29 from 2026—plus one additional completed reference-thesis PDF in the 2027 folder. In the 2024–2025 set, 15/16 organized study content by objective/domain and presented variables in prose or lists. One work used a standalone “Xác định các biến số” section with three tables; five files were revisions of that same work and count once. Those tables used variable name, definition, type, and values. The 2026 set predominantly used prose/lists under objective/domain subheadings. Isolated Chapter 2 tables covered methods, measurement/classification criteria, or a specific gene/variant; they did not establish a consistent variable-table schema. The additional completed PDF used a variable table with name, type, and values but no explicit operational-definition field. Labels inside Chapter 2 image objects were not OCR-verified, so these observations describe extractable text, not every image label. These examples support more than one presentation form, not a universal requirement. When a table is used, require an operational definition and add source/method, timepoint, unit, cutoff, and derived rule where needed to reproduce the variable. Follow the current applicable guide first. Check gaps or conflicts against the approved protocol, instrument, and source data; never silently correct by plausibility.
+The review covered 45 project theses: 16 from 2024 and 2025, and 29 from 2026. It also included one completed reference thesis PDF in the 2027 folder.
+
+In the 2024 and 2025 set, 15 of 16 theses presented variables in prose or lists under objective or domain headings. One used a separate “Xác định các biến số” section with three tables. Five files were revisions of that same thesis and count as one work. Its tables included variable name, definition, type, and values.
+
+The 2026 theses also usually organized content by objective and domain. Some Chapter 2 tables described methods, measurements, classification criteria, or a specific gene or variant. The reference thesis PDF had a variable table with name, type, and values, but no operational definition. Labels embedded in Chapter 2 images were not OCR-checked, so text extraction may miss them.
+
+These examples show several usable layouts; the applicable guide determines mandatory formatting. Whatever format is used, define each variable so another reader can reproduce it. Add source or method, timepoint, unit, cutoff, and derived rule when relevant. Check unresolved details against the approved protocol and instrument.
 
 
 
