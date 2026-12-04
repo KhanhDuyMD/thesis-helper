@@ -8,6 +8,8 @@ Skill hỗ trợ xây dựng, rà soát và chuẩn hóa đề cương/luận v�
 - Liên kết mục tiêu nghiên cứu với Chương 1–4, kết luận và kiến nghị.
 - Hướng dẫn tổ chức Chương 2 theo thiết kế và mục tiêu; viết phương pháp đủ rõ để tái lập, tránh lặp tổng quan hoặc đưa phần giải thích kết quả/bàn luận vào phương pháp.
 - Duy trì từ điển biến thống nhất giữa đề cương, phiếu thu thập, dữ liệu, mã phân tích, bảng kết quả và kết luận.
+- Lập kế hoạch cỡ mẫu theo mục tiêu và thiết kế, với công thức và hiệu chỉnh phù hợp.
+- Dùng humanizer để gọt câu chữ học thuật mà vẫn giữ nguyên nội dung khoa học.
 - Lập kế hoạch bảng/hình và prompt cho agent R phân tích, trình bày Chương 3.
 - Áp dụng hướng dẫn trình bày theo đúng trường, chương trình, loại tài liệu và phiên bản quy định; phân biệt quy định chính thức với ví dụ trong luận văn.
 
@@ -50,6 +52,7 @@ Skill sẽ xác định hướng dẫn áp dụng trước khi đưa quy tắc t
 - [`SKILL.md`](SKILL.md): hướng dẫn cốt lõi và điều hướng tài liệu tham chiếu.
 - [`references/formatting-guidance.md`](references/formatting-guidance.md): quy tắc định dạng theo loại tài liệu và phạm vi áp dụng.
 - [`references/thesis-framework.md`](references/thesis-framework.md): cấu trúc luận văn, thiết kế nghiên cứu, Chương 2 và chuẩn hóa biến.
+- [`references/sample-size-methods.md`](references/sample-size-methods.md): công thức cỡ mẫu, kiểm định và hiệu chỉnh.
 - [`references/r-chapter3-agent.md`](references/r-chapter3-agent.md): yêu cầu và mẫu prompt cho agent R phân tích/trình bày Chương 3.
 - [`agents/openai.yaml`](agents/openai.yaml): tên hiển thị và prompt mặc định trong giao diện hỗ trợ.
 
