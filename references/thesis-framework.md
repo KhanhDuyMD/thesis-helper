@@ -170,7 +170,7 @@ Chapter 2 must define population, unit of observation, criteria, sample size, sa
 
 ### Presenting variables in “Nội dung nghiên cứu”
 
-- Organize 2.2.4 under the approved objectives, then group variables by meaningful domain (for example, general, clinical, laboratory, treatment, or outcome variables). Keep that sequence aligned with the design and planned analyses; these are organizing choices, not mandatory subsection names or order.
+- Under 2.2.4, follow this order: **general characteristics → Objective 1 → Objective 2 → Objective 3, if present**. Use a “Đặc điểm chung” subsection first, then one subsection per approved objective in its original order. Do not omit an approved objective or invent an extra one. Within each objective, group variables by meaningful domain (for example, clinical, laboratory, treatment, or outcome variables) when that improves readability.
 - Present variable definitions as concise prose, hierarchical lists, or a clearly structured table according to the applicable guide, study design, and amount/type of variables. Organize them by objective or meaningful domain. A table is useful when several variables share comparable definition fields, but it is not mandatory; do not let it replace prose about the population, measurement process, or procedures.
 - When a variable table is used, include at least the variable name, operational definition, type/scale, and applicable values/categories or codes. Add source/instrument, collection or measurement method, timepoint/window, unit, cutoff/boundary, and derived rule where needed to reproduce the classification. The local table example used columns for variable name, definition, type, and value; its other measurement details were not a consistent column schema.
 - Introduce the shared measurement frame once for a coherent group—such as source, setting, instrument, or assessment visit—then state variable-specific exceptions beside the variable. Avoid one long paragraph that mixes unrelated constructs, and avoid bare lists that name variables without defining how they are obtained or classified.
@@ -327,3 +327,4 @@ Keep discussion parallel to chapter 3. For each result section: summarize key fi
 - Conclusion answers objectives only.
 - Recommendations come from results.
 - References are cited and formatted consistently.
+
