@@ -4,16 +4,34 @@ Use this reference only after identifying the institution, degree/program, docum
 
 ## SDH postgraduate proposal guide (2024)
 
-Apply these details only to proposals governed by the cited 2024 SDH proposal guide, not to completed theses or other institutions. The guide's proposal page and chapter-length limits are proposal-specific planning requirements, not targets for a completed thesis:
+The attached PDF is the 2024 postgraduate proposal guide from Can Tho University of Medicine and Pharmacy. Apply it only to proposals governed by that guide, not to completed theses or doctoral dissertations. Its page limits are proposal-specific:
 
+- Mở đầu: 1–2 pages, covering the rationale and objectives.
 - Total proposal length: master's/BSNT 24–35 pages; CKII 28–40 pages, excluding timeline, references, and appendices.
 - Chapter 1: 12–16 pages for master's/BSNT; 16–20 for CKII.
 - Chapter 2: 8–12 pages for master's/BSNT; 12–15 for CKII.
 - Planned Chapter 3: 3–5 pages.
 - Times New Roman 14 pt, 1.5 line spacing, A4 single-sided, margins top 3.5 cm, bottom 3 cm, left 3.5 cm, right 2 cm; page numbers centered at top.
+- Proposal pagination starts at Mở đầu and ends after Chapter 3, Dự kiến kết quả.
 - Put chapter number and chapter title on two lines. Use Arabic-numbered headings, at most four levels, and at least two child headings within a heading group. Number tables, figures, and equations by chapter. Put table titles above and figure titles below. Keep the table of contents within 1.5 pages.
+- Do not abbreviate in the table of contents, Mở đầu, or conclusion. Define a permitted abbreviation at first use and list abbreviations alphabetically.
+- Number citations in square brackets in reference-list order. Cite sources for borrowed tables, figures, equations, and ideas; include page numbers for direct quotations when applicable.
+- Keep data-collection forms and questionnaires in the appendix in the original form used for the study. The appendix should support the proposal and remain shorter than the main text.
+
+The PDF's illustrative Chapter 1 outline places a general overview before research status, with studies from the world before studies from Vietnam. The user-requested Chapter 1 sequence adds objective-specific sections between those parts. Keep that content order identified as a user request, not as a rule stated in the PDF.
 
 Verify every limit against the actual guide before applying; do not transfer proposal quotas to a completed thesis.
+
+## User-specified doctoral dissertation requirements
+
+These are direct user instructions, separate from the attached SDH 2024 proposal guide. Apply them to doctoral dissertations when the user requests this format:
+
+- Chapters 1, 3, and 4 should each take about one quarter of the dissertation length, excluding references and appendices.
+- Chapter 2 should take one fifth to one sixth of that length.
+- Keep the conclusion to two pages and recommendations to one page.
+- Number pages from Mở đầu through Kiến nghị.
+
+Do not transfer these doctoral-dissertation proportions or pagination rules to proposals or other degrees. The attached PDF's pagination rule ends at the proposal's planned-results chapter. The PDF also bans abbreviations in Mở đầu; the user's request permits abbreviations only in proper names. If both rules govern the same document, flag the difference and follow the user's explicit instruction for this workflow.
 
 ## Local completed-thesis guide
 
@@ -37,3 +55,4 @@ Check the current institution-issued guide before applying these exact rules to 
 ## Document-format check
 
 Before drafting, record: guide title/version/date and scope; proposal versus completed thesis; degree/program; required front matter and chapters; heading depth/names/numbering; page and chapter limits; font/spacing/margins/pagination; contents rules; caption/table/figure/equation style; reference and appendix rules. Mark each as `required by guide`, `local example`, or `working recommendation`.
+
