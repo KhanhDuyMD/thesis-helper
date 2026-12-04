@@ -10,11 +10,12 @@ description: Build, review, and operationalize Vietnamese medical/health-science
 1. Identify institution, degree/program, document type (proposal or completed thesis), study design, and applicable current formatting guide before drafting.
 2. Identify main analysis direction: descriptive, associated factors, treatment, diagnosis, prognosis, prediction model, survival, genetics, scale validation, qualitative, or mixed-methods.
 3. Align title, objectives, chapter 2, chapter 3, chapter 4, conclusion, and recommendations.
-4. Build Chapter 2 before Chapter 3. In “Nội dung nghiên cứu,” use this order: general characteristics, Objective 1, Objective 2, then Objective 3 if present. Organize variables within each objective by meaningful domain; use concise prose, nested lists, or a clear table as permitted by the applicable guide and study design. Keep the canonical variable register as an internal quality-control aid unless the guide requires it in the thesis. Align definitions with the objectives, collection form, dataset/code, analyses, Chapter 3, and conclusion.
-5. Treat chapter outlines, section names, numbering, and page counts as guide-specific. Separate official requirements from local examples; do not turn sample variation into universal rules.
+4. Build Chapter 2 before Chapter 3. In “Nội dung nghiên cứu” (2.2.4), start with “Đặc điểm chung,” then cover Mục tiêu 1, Mục tiêu 2, and Mục tiêu 3 when present. Give each approved objective its own subsection in proposal order, and keep its variables there. Use prose, lists, or a table as the applicable guide allows. Keep the canonical variable register internal unless the guide requires it in the thesis. Check each definition against the objective, collection form, dataset/code, analysis, Chapter 3, and conclusion.
+5. Keep the 2.2.4 order above. Follow the applicable guide for other chapter outlines, headings, numbering, and page limits. Use theses to see possible layouts; follow the guide for requirements.
 6. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep chapter 3 results-only, without causal explanation or literature comparison.
 7. Keep chapter 4 parallel to chapter 3; compare with literature and explain findings there.
 8. Keep conclusions matched to objectives only.
+9. After the scientific content is settled, use the humanizer skill on narrative prose that sounds formulaic. Preserve headings and their order, medical terms, variable names and definitions, methods, values, units, cutoffs, citations, and findings. Check each rewrite against the source.
 
 ## Use References
 
