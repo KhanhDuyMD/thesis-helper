@@ -63,4 +63,4 @@ Skill sẽ xác định hướng dẫn áp dụng trước khi đưa quy tắc t
 
 ## Giấy phép
 
-Repository chưa khai báo tệp giấy phép. Hãy liên hệ chủ repository trước khi tái phân phối hoặc sử dụng ngoài phạm vi được cho phép.
+Nội dung trong repository được cấp phép theo Apache License 2.0 (`Apache-2.0`). Xem [LICENSE](LICENSE).
