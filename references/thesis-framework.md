@@ -116,7 +116,7 @@ Qualitative:
 
 The following are user-requested content rules, separate from the attached SDH 2024 proposal guide.
 
-- Keep Mở đầu to no more than two pages.
+- Luận văn: keep Mở đầu to no more than two pages. Luận án: 2–3 pages.
 - State the problem and why it matters. Include relevant numerical evidence and cite the source beside each statistic. Do not invent a number or citation.
 - Explain the evidence gap or local need, then restate the approved thesis title and objectives exactly.
 - Do not use abbreviations in Mở đầu except in proper names.

@@ -4,6 +4,8 @@ Skill hỗ trợ xây dựng, rà soát và chuẩn hóa đề cương/luận v�
 
 ## Tính năng
 
+- Xác định yêu cầu là luận văn hay luận án. Luận văn giữ quy định cũ; luận án: Mở đầu 2–3 trang, Chương 1 20–24 trang, Chương 2 14–16 trang, Nội dung nghiên cứu trích dẫn tài liệu cụ thể, quy định hoặc văn bản pháp luật.
+- Văn phong: dùng từ ngữ liên kết, tránh đoạn quá ngắn; không viết câu thận trọng ở Chương 1; không tự nhắc nghiên cứu đang thực hiện ở Chương 1, 2.
 - Phân loại thiết kế nghiên cứu và hướng phân tích: mô tả, yếu tố liên quan, bệnh-chứng, đoàn hệ, can thiệp/trước-sau, chẩn đoán, tiên lượng, sống còn, di truyền, định tính và các thiết kế hỗn hợp.
 - Liên kết mục tiêu nghiên cứu với Chương 1–4, kết luận và kiến nghị.
 - Hướng dẫn tổ chức Chương 2 theo thiết kế và mục tiêu; viết phương pháp đủ rõ để tái lập, tránh lặp tổng quan hoặc đưa phần giải thích kết quả/bàn luận vào phương pháp.

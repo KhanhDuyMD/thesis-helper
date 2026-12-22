@@ -26,6 +26,7 @@ Verify every limit against the actual guide before applying; do not transfer pro
 
 These are direct user instructions, separate from the attached SDH 2024 proposal guide. Apply them to doctoral dissertations when the user requests this format:
 
+- Page counts take priority over proportions: Mở đầu 2–3 pages, Chapter 1 20–24 pages, Chapter 2 14–16 pages.
 - Chapters 1, 3, and 4 should each take about one quarter of the dissertation length, excluding references and appendices.
 - Chapter 2 should take one fifth to one sixth of that length.
 - Keep the conclusion to two pages and recommendations to one page.

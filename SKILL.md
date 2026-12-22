@@ -7,16 +7,34 @@ description: Build, review, and operationalize Vietnamese medical/health-science
 
 ## Core Workflow
 
+0. Check first whether the request is for a **luận văn** (master's, CKII, BSNT thesis) or a **luận án** (doctoral dissertation, NCS). Decide from the degree/program or the user's own words, not from a folder or filename; if it is unclear, ask before drafting. For a luận văn, follow the workflow below unchanged. For a luận án, also apply “Luận án requirements”.
 1. Identify the institution, degree/program, document type, and study design before drafting. For a proposal, classify it as a CKII thesis proposal or an NCS research proposal; do not infer this from the folder or filename. Select a guide whose scope covers that exact type.
 2. Identify main analysis direction: descriptive, associated factors, treatment, diagnosis, prognosis, prediction model, survival, genetics, scale validation, qualitative, or mixed-methods.
 3. Align title, objectives, chapter 2, chapter 3, chapter 4, conclusion, and recommendations.
-4. For the user-requested format, keep Mở đầu to at most two pages and follow the content order in `references/thesis-framework.md`. Keep those user instructions separate from rules in attached guides.
+4. For the user-requested format, keep Mở đầu to at most two pages for a luận văn (2–3 pages for a luận án) and follow the content order in `references/thesis-framework.md`. Keep those user instructions separate from rules in attached guides.
 5. Build Chapter 2 before Chapter 3. In “Nội dung nghiên cứu” (2.2.4), start with “Đặc điểm chung,” then cover Mục tiêu 1, Mục tiêu 2, and Mục tiêu 3 when present. Give each approved objective its own subsection in proposal order, and keep its variables there. Use prose, lists, or a table as the applicable guide allows. Keep the canonical variable register internal unless the guide requires it in the thesis. Check each definition against the objective, collection form, dataset/code, analysis, Chapter 3, and conclusion.
 6. Keep the 2.2.4 order above. Follow the applicable guide for other chapter outlines, headings, numbering, and page limits. Use theses to see possible layouts; follow the guide for requirements.
 7. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep Chapter 3 results-only, without causal explanation or literature comparison.
 8. Keep Chapter 4 parallel to Chapter 3; compare with literature and explain findings there.
 9. Keep conclusions matched to objectives only.
 10. After the scientific content is settled, use the humanizer skill on narrative prose that sounds formulaic. Preserve headings and their order, medical terms, variable names and definitions, methods, values, units, cutoffs, citations, and findings. Check each rewrite against the source.
+
+## Luận án requirements
+
+User-specified; apply only to a luận án, including its NCS research proposal. They replace the luận văn page limits.
+
+- Mở đầu: 2–3 pages.
+- Chapter 1: 20–24 pages.
+- Chapter 2: 14–16 pages.
+- “Nội dung nghiên cứu” (2.2.4): support definitions, classifications, cutoffs, and assessment criteria with a specific source beside each one: a published document, professional guideline, regulation, or legal document. For regulations and legal documents, give the type, number, issuing body, and date, and check that the version is still in force. Never invent a source; mark a missing one as needing confirmation.
+- Reach the page ranges with substantive, sourced content, not padding or repetition.
+
+## Writing style (luận văn and luận án)
+
+- Link sentences and paragraphs with Vietnamese connectives and transition phrases, often at the start of a sentence or paragraph (for example “Bên cạnh đó”, “Tuy nhiên”, “Do đó”, “Ngoài ra”, “Cụ thể”, “Mặt khác”). Match each connective to the real logical relation and vary them.
+- Avoid very short paragraphs; merge related points into one developed paragraph. Variable definitions in 2.2.4 keep their one-variable-per-paragraph layout.
+- Chapter 1: do not write hedging or cautionary sentences (for example “cần thận trọng khi diễn giải”, “cần thêm nghiên cứu để khẳng định”). State each finding directly, limited to what its source shows.
+- Chapters 1 and 2: do not refer to the study being carried out (for example “nghiên cứu của chúng tôi”, “trong nghiên cứu này”, “đề tài này”). In Chapter 2, state the methods directly.
 
 ## Use References
 
@@ -53,7 +71,7 @@ When helping write or plan a thesis, produce:
 1. Normalized title.
 2. Study design classification.
 3. Specific measurable objectives.
-4. Mở đầu outline with cited numerical context, title and objectives, within two pages.
+4. Mở đầu outline with cited numerical context, title and objectives, within two pages (luận văn) or 2–3 pages (luận án).
 5. Chapter 1 outline: disease overview, Objective 1, Objective 2, Objective 3 if present, research worldwide, then research in Vietnam.
 6. Chapter 2 framework aligned to design, including the sample-size formula, assumptions, input sources, and adjustments.
 7. Chapter 3 table/figure plan aligned to the objectives and design, with title, analytic N/denominator, groups/timepoints, cell layout, units/summary format, consistent number format, test/model notes, and model effect/CI/reference/scale/adjustment when applicable; use the 3.1 general-characteristics opening when appropriate.
