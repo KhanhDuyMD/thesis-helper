@@ -17,7 +17,7 @@ description: Build, review, and operationalize Vietnamese medical/health-science
 7. Use section 3.1 for general participant characteristics as a local-corpus default when appropriate; organize later sections by approved objectives, study design, and analyses performed. Do not copy a fixed sequence from examples. Keep Chapter 3 results-only, without causal explanation or literature comparison.
 8. Keep Chapter 4 parallel to Chapter 3; compare with literature and explain findings there.
 9. Keep conclusions matched to objectives only.
-10. After the scientific content is settled, use the humanizer skill on narrative prose that sounds formulaic. Preserve headings and their order, medical terms, variable names and definitions, methods, values, units, cutoffs, citations, and findings. Check each rewrite against the source.
+10. After the scientific content is settled, edit Vietnamese prose with `references/write-natural-vietnamese/guide.md`; use the humanizer skill only for English prose that sounds formulaic. Preserve headings and their order, medical terms, variable names and definitions, methods, values, units, cutoffs, citations, and findings. Check each rewrite against the source.
 
 ## Luận án requirements
 
@@ -30,6 +30,8 @@ User-specified; apply only to a luận án, including its NCS research proposal.
 - Reach the page ranges with substantive, sourced content, not padding or repetition.
 
 ## Writing style (luận văn and luận án)
+
+Read `references/write-natural-vietnamese/guide.md` before writing or editing Vietnamese prose. Where it conflicts with this file or the institution's guide, those take precedence (for example, the Chapter 1 rule on cautionary sentences).
 
 - Link sentences and paragraphs with Vietnamese connectives and transition phrases, often at the start of a sentence or paragraph (for example “Bên cạnh đó”, “Tuy nhiên”, “Do đó”, “Ngoài ra”, “Cụ thể”, “Mặt khác”). Match each connective to the real logical relation and vary them.
 - Avoid very short paragraphs; merge related points into one developed paragraph. Variable definitions in 2.2.4 keep their one-variable-per-paragraph layout.

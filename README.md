@@ -11,13 +11,13 @@ Skill hỗ trợ xây dựng, rà soát và chuẩn hóa đề cương/luận v�
 - Hướng dẫn tổ chức Chương 2 theo thiết kế và mục tiêu; viết phương pháp đủ rõ để tái lập, tránh lặp tổng quan hoặc đưa phần giải thích kết quả/bàn luận vào phương pháp.
 - Duy trì từ điển biến thống nhất giữa đề cương, phiếu thu thập, dữ liệu, mã phân tích, bảng kết quả và kết luận.
 - Lập kế hoạch cỡ mẫu theo mục tiêu và thiết kế, với công thức và hiệu chỉnh phù hợp.
-- Dùng humanizer để gọt câu chữ học thuật mà vẫn giữ nguyên nội dung khoa học.
+- Viết và biên tập tiếng Việt theo [`write-natural-vietnamese`](https://github.com/KhanhDuyMD/write-natural-vietnamese), tự đồng bộ từ kho gốc; dùng humanizer cho đoạn tiếng Anh.
 - Lập kế hoạch bảng/hình và prompt cho agent R phân tích, trình bày Chương 3.
 - Áp dụng hướng dẫn trình bày theo đúng trường, chương trình, loại tài liệu và phiên bản quy định; phân biệt quy định chính thức với ví dụ trong luận văn.
 
 ## Cài đặt cho Claude
 
-Skill chỉ gồm các tệp Markdown, không cần cài thư viện hay package. Riêng bước gọt câu chữ dùng thêm skill `humanizer` nếu máy đã có.
+Skill chỉ gồm các tệp Markdown, không cần cài thư viện hay package. Hướng dẫn viết tiếng Việt đã kèm sẵn; bước gọt câu chữ tiếng Anh dùng thêm skill `humanizer` nếu máy đã có.
 
 ### Claude Code
 
@@ -83,7 +83,8 @@ thesis-helper/
 │   ├── thesis-framework.md       # Cấu trúc luận văn, thiết kế nghiên cứu, Chương 2, biến số
 │   ├── formatting-guidance.md    # Định dạng theo loại tài liệu và phạm vi áp dụng
 │   ├── sample-size-methods.md    # Công thức cỡ mẫu, kiểm định và hiệu chỉnh
-│   └── r-chapter3-agent.md       # Mẫu prompt cho agent R làm Chương 3
+│   ├── r-chapter3-agent.md       # Mẫu prompt cho agent R làm Chương 3
+│   └── write-natural-vietnamese/ # Bản sao tự động, không sửa tại đây
 ├── agents/
 │   └── openai.yaml               # Tên hiển thị cho Codex, Claude không dùng
 ├── README.md
@@ -103,6 +104,10 @@ thesis-helper/
 | Revision workflow | Sửa luận văn đã có |
 | Sample-size presentation | Cách trình bày cỡ mẫu |
 | Privacy | Không đưa dữ liệu nhận dạng vào repository |
+
+## Đồng bộ write-natural-vietnamese
+
+Sửa nội dung tại kho [`write-natural-vietnamese`](https://github.com/KhanhDuyMD/write-natural-vietnamese). Workflow `.github/workflows/sync-write-natural-vietnamese.yml` kiểm tra mỗi giờ và commit bản mới vào `references/write-natural-vietnamese/`; mọi sửa đổi trực tiếp trong thư mục này sẽ bị ghi đè. Để đồng bộ ngay, mở tab **Actions**, chọn **Sync write-natural-vietnamese** rồi bấm **Run workflow**. GitHub tự tắt lịch chạy nếu kho công khai không có hoạt động trong 60 ngày; khi đó bật lại trong tab Actions.
 
 ## Nguyên tắc sử dụng
 

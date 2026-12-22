@@ -1,0 +1,33 @@
+name: Sync write-natural-vietnamese
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the latest guide
+        run: |
+          src="$RUNNER_TEMP/wnv"
+          dst=references/write-natural-vietnamese
+          git clone --depth 1 https://github.com/KhanhDuyMD/write-natural-vietnamese.git "$src"
+          rm -rf "$dst"
+          mkdir -p "$dst"
+          # Renamed so the package keeps a single SKILL.md.
+          cp "$src/SKILL.md" "$dst/guide.md"
+          cp -r "$src/references" "$dst/references"
+      - name: Commit if changed
+        run: |
+          git add references/write-natural-vietnamese
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync write-natural-vietnamese"
+          git push
